@@ -800,7 +800,7 @@ section,
   font-size: 20px;
   font-weight: 1000;
   /* text-transform: uppercase; */
-  color: black;
+  color: var(--accent-color)
   /* margin-bottom: 10px; */
 }
 .resume .resume-item h5 {
@@ -808,7 +808,7 @@ section,
   font-size: 20px;
   font-weight: 1000;
   /* text-transform: uppercase; */
-  color: var(--accent-color);
+  color: black;
   margin-bottom: 10px;
 }
 
