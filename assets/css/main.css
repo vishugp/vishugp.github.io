@@ -800,7 +800,15 @@ section,
   font-size: 20px;
   font-weight: 1000;
   /* text-transform: uppercase; */
-  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  color: black;
+  /* margin-bottom: 10px; */
+}
+.resume .resume-item h5 {
+  /* line-height: 20px; */
+  font-size: 20px;
+  font-weight: 1000;
+  /* text-transform: uppercase; */
+  color: var(--accent-color);
   margin-bottom: 10px;
 }
 
@@ -812,9 +820,16 @@ section,
   margin-bottom: 0px;
 }
 
-.resume .resume-item ul {
-  padding-left: 20px;
-  
+
+
+.resume .resume-item ul.resume-dropdown-list {
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+    list-style: none;
+}
+
+.resume .resume-item ul.resume-dropdown-list ul.resume-dropdown-list {
+    padding-left: 15px !important;
 }
 
 .resume .resume-item ul li {
